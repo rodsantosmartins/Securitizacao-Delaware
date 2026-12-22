@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Para citar este painel, usar os dados abaixo."
+type: software
+title: "Securitização de Royalties: a Operação Delaware do Rioprevidência"
+abstract: "Painel sobre a securitização dos royalties e participações especiais do Estado do Rio de Janeiro (Operação Delaware): quanto trouxe, quanto custou e quanto ainda falta pagar. Traz o caminho do dinheiro, a evolução anual e mensal, o custo por série, o cronograma da dívida e a linha do tempo de 2013 a 2028."
+authors:
+  - family-names: Martins
+    given-names: Rodrigo
+version: "4"
+url: "https://rodsantosmartins.github.io/Securitizacao-Delaware/"
+repository-code: "https://github.com/rodsantosmartins/Securitizacao-Delaware"
+date-released: "2026-12-22"
+keywords:
+  - royalties
+  - participação especial
+  - securitização
+  - Rioprevidência
+  - Operação Delaware
+  - Estado do Rio de Janeiro

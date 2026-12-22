@@ -1,0 +1,32 @@
+# Securitização de Royalties
+
+**Site:** https://rodsantosmartins.github.io/Securitizacao-Delaware/
+
+Painel sobre a Operação Delaware, a securitização dos royalties e participações especiais do Estado do Rio de Janeiro feita pelo Rioprevidência. Mostra quanto a operação trouxe, quanto custou e quanto ainda falta pagar, com dados até 30/09/2026.
+
+- **Resumo**: captação, despesa, repasse e saldo a pagar.
+- **Caminho do dinheiro**: da receita bruta do petróleo ao repasse ao Rioprevidência, por ano.
+- **Evolução**: receita, despesa da operação e repasse, por ano e por mês.
+- **Custo**: juros, principal, reservas, tributos e taxas, e a conta de cada emissão até o valor líquido.
+- **Quanto falta pagar**: saldo devedor e cronograma das quatro séries.
+- **Linha do tempo**: emissões, gatilhos, waivers e liberações, de 2013 a 2028.
+- **Apoio**: metodologia, glossário e download dos dados em CSV.
+
+O menu **Outros painéis**, no cabeçalho, leva aos painéis [Brent de equilíbrio do Rioprevidência](https://rodsantosmartins.github.io/Fronteira-de-Equilibro-Rioprevidencia/) e [Petróleo em Disputa](https://rodsantosmartins.github.io/Petroleo-em-disputa/).
+
+**Autor:** Rodrigo Martins.
+
+## Como publicar no GitHub Pages
+
+1. No repositório, abra **Settings → Pages**.
+2. Escolha **Deploy from a branch**, a branch `main` e a pasta `/ (root)`, e salve.
+3. O endereço do site aparece na mesma página depois de um ou dois minutos.
+
+## Observações
+
+- O site é um único arquivo HTML, com os dados dentro dele. Nenhum servidor é necessário.
+- Para atualizar, substitua o `index.html` pela nova versão do painel e, no `CITATION.cff`, atualize `version` e `date-released`.
+
+## Como citar
+
+MARTINS, Rodrigo. *Securitização de Royalties*: a Operação Delaware do Rioprevidência. Versão 4. Rio de Janeiro, 2026. Disponível em: https://rodsantosmartins.github.io/Securitizacao-Delaware/. Acesso em: dd mmm. aaaa.
