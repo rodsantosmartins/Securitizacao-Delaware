@@ -30,3 +30,7 @@ O menu **Outros painéis**, no cabeçalho, leva aos painéis [Brent de equilíbr
 ## Como citar
 
 MARTINS, Rodrigo. *Securitização de Royalties*: a Operação Delaware do Rioprevidência. Versão 4. Rio de Janeiro, 2026. Disponível em: https://rodsantosmartins.github.io/Securitizacao-Delaware/. Acesso em: dd mmm. aaaa.
+
+## Licença
+
+Conteúdo licenciado sob a [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Pode ser copiado, adaptado e redistribuído, inclusive para fins comerciais, desde que seja citada a autoria (Rodrigo Martins) e indicado se houve alterações. Veja o arquivo `LICENSE`.
