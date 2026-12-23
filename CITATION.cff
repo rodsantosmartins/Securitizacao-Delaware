@@ -6,7 +6,7 @@ abstract: "Painel sobre a securitização dos royalties e participações especi
 authors:
   - family-names: Martins
     given-names: Rodrigo
-version: "14"
+version: "25"
 license: CC-BY-4.0
 url: "https://rodsantosmartins.github.io/Securitizacao-Delaware/"
 repository-code: "https://github.com/rodsantosmartins/Securitizacao-Delaware"
