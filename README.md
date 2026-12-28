@@ -10,6 +10,7 @@ Painel sobre a Operação Delaware, a securitização dos royalties e participa�
 - **Custo**: da despesa bruta à despesa líquida das devoluções de reservas, juros, principal, reservas, tributos e taxas, e a conta de cada emissão até o valor líquido.
 - **Quanto falta pagar**: saldo devedor e cronograma das quatro séries.
 - **Linha do tempo**: emissões, gatilhos, waivers e liberações, de 2013 a 2028.
+- **Documentos**: leis e decisões do TCE-RJ sobre a operação. Os extratos em PDF ficam na pasta `documentos`, com tarjas; os originais são do Tribunal de Contas do Estado do Rio de Janeiro.
 - **Apoio**: metodologia, glossário e download dos dados em CSV.
 
 O menu **Outros painéis**, no cabeçalho, leva aos painéis [Projeção de Receitas](https://rodsantosmartins.github.io/Projecao-Receitas-RPE/), [Brent de equilíbrio do Rioprevidência](https://rodsantosmartins.github.io/Fronteira-de-Equilibro-Rioprevidencia/) e [Petróleo em Disputa](https://rodsantosmartins.github.io/Petroleo-em-disputa/).
@@ -29,7 +30,7 @@ O menu **Outros painéis**, no cabeçalho, leva aos painéis [Projeção de Rece
 
 ## Como citar
 
-MARTINS, Rodrigo. *Securitização de Royalties*: a Operação Delaware do Rioprevidência. Versão 32. Rio de Janeiro, 2026. Disponível em: https://rodsantosmartins.github.io/Securitizacao-Delaware/. Acesso em: dd mmm. aaaa.
+MARTINS, Rodrigo. *Securitização de Royalties*: a Operação Delaware do Rioprevidência. Versão 33. Rio de Janeiro, 2026. Disponível em: https://rodsantosmartins.github.io/Securitizacao-Delaware/. Acesso em: dd mmm. aaaa.
 
 ## Licença
 
